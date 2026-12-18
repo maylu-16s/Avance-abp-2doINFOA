@@ -1,6 +1,8 @@
 # Avance-abp-2doINFOA
 Avance ABP de Programación 2doINFOA
 
+Integrantes: OLMEDO PAULA, LAZO ADRIANA, GONZALEZ DANNA, ACUÑA MARIA, FRANCO MAYTE
+
 ## 1. Contexto del problema
 
 Descripción del problema
